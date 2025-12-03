@@ -1,16 +1,34 @@
-# logitrack_app
+# LogiTrack - Aplikasi Monitoring Pengiriman (UTS Pemrograman IV)
 
-A new Flutter project.
+Aplikasi ini dibuat sebagai pemenuhan **Asesmen Tengah Semester (UTS)** mata kuliah Pemrograman IV. Aplikasi ini dibangun menggunakan Framework Flutter dan mensimulasikan sistem pelacakan paket sederhana dengan fitur Login dan Dashboard dinamis.
 
-## Getting Started
+## 📋 Fitur & Pengerjaan Soal
 
-This project is a starting point for a Flutter application.
+Aplikasi ini mencakup penyelesaian untuk Soal 1 hingga Soal 5 dengan rincian sebagai berikut:
 
-A few resources to get you started if this is your first Flutter project:
+1.  **Desain UI Item Pengiriman (Soal 1)**
+    * Menggunakan widget `Card` dan `ListTile` untuk menampilkan informasi resi, penerima, dan status.
+2.  **Manajemen Data / Model (Soal 2)**
+    * Implementasi class `DeliveryTask` dengan `factory method` untuk parsing JSON.
+3.  **Halaman Login & Validasi (Soal 3)**
+    * Validasi password (tidak boleh kosong & minimal 6 karakter).
+    * Fitur *toggle visibility* (sembunyikan/lihat) password.
+4.  **Menampilkan Data Dinamis (Soal 4)**
+    * Menggunakan `FutureBuilder` untuk menangani state: *loading*, *error*, dan *hasData*.
+5.  **Integrasi Mock API (Soal 5)**
+    * Simulasi pengambilan data asinkron (async) dengan delay 2 detik.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📂 Struktur Folder & Penjelasan File
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Berikut adalah struktur folder dalam folder `lib/` beserta fungsinya:
+
+```text
+lib/
+├── main.dart                  # Entry point aplikasi (Menjalankan LoginPage pertama kali).
+├── models/
+│   └── delivery_task.dart     # (Jawaban Soal 2) Model data untuk merepresentasikan objek Pengiriman dari JSON.
+├── services/
+│   └── api_service.dart       # (Jawaban Soal 5) Simulasi API untuk mengambil data dummy secara asinkron.
+└── ui/
+    ├── login_page.dart        # (Jawaban Soal 3) Halaman Login dengan validasi form dan obscure text.
+    └── dashboard_page.dart    # (Jawaban Soal 1 & 4) Halaman utama yang menampilkan list pengiriman menggunakan FutureBuilder.
